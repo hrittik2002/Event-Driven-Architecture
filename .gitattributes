@@ -1,0 +1,11 @@
+# Normalize line endings for cross-platform clones
+* text=auto eol=lf
+
+# Treat binaries as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.pdf binary
